@@ -7,4 +7,4 @@
 
 # Download
 
-* [Nodejs Download](https://nodejs.org/zh-cn/download)：Nodejs 是异步事件驱动的JavaScript运行库。
+* [Nodejs Download](https://nodejs.org/zh-cn/download)：Nodejs是异步事件驱动的JavaScript运行库。
