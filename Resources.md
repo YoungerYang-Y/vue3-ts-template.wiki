@@ -1,4 +1,4 @@
-# Docs
+# Document
 
 * [Pnpm Docs](https://pnpm.io/zh/motivation): 快速的，节省磁盘空间的包管理工具。
 * [Typescript Docs](https://www.typescriptlang.org/zh/docs/)：JavaScript的超集，静态类型检查，跨平台兼容性。
