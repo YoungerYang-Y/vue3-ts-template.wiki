@@ -1,0 +1,10 @@
+# Docs
+
+* [Pnpm Docs](https://pnpm.io/zh/motivation): 快速的，节省磁盘空间的包管理工具。
+* [Typescript Docs](https://www.typescriptlang.org/zh/docs/)：JavaScript的超集，静态类型检查，跨平台兼容性。
+* [ESLint Docs](https://eslint.org/docs/latest/)：静态代码分析工具，统一代码风格。
+* [JavaScript info](https://zh.javascript.info/)：现代JavaScript教程。
+
+# Download
+
+* [Nodejs Download](https://nodejs.org/zh-cn/download)
