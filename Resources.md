@@ -8,3 +8,7 @@
 # Download
 
 * [Nodejs Download](https://nodejs.org/zh-cn/download)：Nodejs是异步事件驱动的JavaScript运行库。
+
+# Support
+
+* [Nodejs ES2024 support](https://node.green/#ES2024)
