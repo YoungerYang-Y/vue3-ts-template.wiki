@@ -12,3 +12,4 @@
 # Support
 
 * [Nodejs ES2024 support](https://node.green/#ES2024)：Nodejs各个版本对ES各个版本的支持情况。
+* [tsconfig/base](https://github.com/tsconfig/bases)：tsconfig.json的参考配置
