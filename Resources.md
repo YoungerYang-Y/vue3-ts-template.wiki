@@ -17,3 +17,7 @@
 # Reference
 
 * [@antfu/eslint-config](https://eslint-config.antfu.me/configs)：ESLint Config Inspector
+* [Vue Router](https://router.vuejs.org/zh/)
+* [unplugin-vue-router](https://uvr.esm.is/)
+* [unplugin-vue-components](https://unplugin.unjs.io/showcase/unplugin-vue-components.html)
+* [unplugin-auto-import](https://unplugin.unjs.io/showcase/unplugin-auto-import.html)
