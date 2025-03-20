@@ -21,3 +21,4 @@
 * [unplugin-vue-router](https://uvr.esm.is/)
 * [unplugin-vue-components](https://unplugin.unjs.io/showcase/unplugin-vue-components.html)
 * [unplugin-auto-import](https://unplugin.unjs.io/showcase/unplugin-auto-import.html)
+* [State of JavaScript](https://stateofjs.com/zh-Hans/)：JavaScript 生态的年度开发者调查项目
